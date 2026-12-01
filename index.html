@@ -1,19 +1,125 @@
 <!doctype html>
-<html lang="nl" ><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fcfaf5"><title>Reken · Wiskunde oefenen</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%233a2452'/%3E%3Cpath d='M9 29l10-15 9 10 11-13M9 37h30' fill='none' stroke='%23dcc8fc' stroke-width='4'/%3E%3C/svg%3E"><style>:root{color-scheme:light;--bg:#fcfaf5;--ink:#30233c;--muted:#665d6d;--plum:#432b62;--violet:#623ea9;--lav:#e9ddff;--apricot:#ffe0bf;--line:#ded8df;--sans:"DM Sans","Avenir Next","Segoe UI",Arial,sans-serif;--display:"Bricolage Grotesque","Avenir Next",var(--sans)}
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fcfaf5"><title>Reken · Wiskunde oefenen</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%233a2452'/%3E%3Cpath d='M9 29l10-15 9 10 11-13M9 37h30' fill='none' stroke='%23dcc8fc' stroke-width='4'/%3E%3C/svg%3E"><style>
+:root{color-scheme:light;--bg:#fcfaf5;--ink:#30233c;--muted:#665d6d;--plum:#432b62;--violet:#623ea9;--lav:#e9ddff;--apricot:#ffe0bf;--line:#ded8df;--sans:"DM Sans","Avenir Next","Segoe UI",Arial,sans-serif;--display:"Bricolage Grotesque","Avenir Next",var(--sans)}
 *{box-sizing:border-box}body{margin:0;color:var(--ink);font:1rem/1.5 var(--sans);background-color:var(--bg);background-image:linear-gradient(#7560990a 1px,transparent 1px),linear-gradient(90deg,#7560990a 1px,transparent 1px);background-size:26px 26px;min-height:100vh;display:flex;flex-direction:column}button,input{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #8658c2;outline-offset:3px}button:disabled{cursor:default}header{background:#fcfaf5f5;border-bottom:1px solid #ded9df}.top,main,footer{width:min(100% - 48px,1040px);margin-inline:auto}.top{min-height:76px;display:flex;align-items:center;gap:18px}.brand,.bare{background:none;border:0;padding:0}.brand{display:flex;align-items:center;gap:10px;font:800 1.65rem var(--display);letter-spacing:-.07em}.logo{width:37px;height:37px;background:var(--plum);border-radius:11px;display:grid;place-items:center;transform:rotate(-5deg)}.logo svg{width:29px;fill:none;stroke:#e2c9ff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.logo circle{fill:#fff0c4}.headsep{height:20px;border-left:1px solid var(--line)}.subject,.muted{color:var(--muted)}.subject{font-size:.92rem}.sound,.outline,.back{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:650;font-size:.92rem;min-height:44px;background:var(--bg);border:1px solid var(--line);border-radius:13px;padding:8px 15px}.sound{margin-left:auto}.sound svg,.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.sound:hover,.outline:hover,.back:hover{background:#f0eaf4}
 main{flex:1;padding:clamp(28px,4vw,60px) 0 46px}.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:30px}.over{font-size:.8rem;text-transform:uppercase;letter-spacing:.13em;font-weight:750;color:#6d577d;display:flex;align-items:center;gap:8px}.over:before{content:"";height:2px;width:23px;background:#a587c3}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--display)}h1{font-size:clamp(2.5rem,5.25vw,4.35rem);letter-spacing:-.069em;line-height:1.02;margin:.15em 0 .19em;font-weight:770}.sub{color:var(--muted);font-size:1.06rem}.progressbox{min-width:215px;border:1px solid var(--line);background:#fffdfa;border-radius:15px;padding:13px 15px;align-self:center}.progtitle{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:.86rem}.progtitle strong{font-variant-numeric:tabular-nums}.track{height:7px;overflow:hidden;background:#e8e1eb;border-radius:9px;margin-top:8px}.track i{display:block;background:#7c54b0;height:100%;border-radius:inherit}.cards{display:grid;grid-template-columns:1fr 1fr;gap:22px}.book{position:relative;display:flex;flex-direction:column;text-align:left;background:#fffcff;border:1px solid #cabbd6;border-radius:22px;padding:0;box-shadow:0 4px 0 #4026500d;overflow:hidden;transition:transform .18s,box-shadow .18s}.book:hover{transform:translateY(-3px);box-shadow:0 7px 0 #40265010}.book.orange{border-color:#dbb995;background:#fffcf8}.cover{width:100%;position:relative;display:block;aspect-ratio:2.65;background:#e1cef6;overflow:hidden;border-bottom:1px solid #40265020}.orange .cover{background:#ffdbb4}.cover svg{width:100%;height:100%;display:block}.tab{position:absolute;top:15px;left:17px;font-size:.76rem;letter-spacing:.035em;font-weight:720;line-height:1;background:#fbf6ffdf;border:1px solid #67438642;color:#4c3465;border-radius:7px;padding:7px 10px}.orange .tab{background:#fff4e4e6;border-color:#80533244;color:#74401e}.bookbody{display:block;padding:18px 23px 15px}.booktitle{display:block;font:760 clamp(1.7rem,3vw,2.4rem)/1.15 var(--display);letter-spacing:-.055em}.bookdesc{display:block;color:var(--muted);margin:3px 0 17px}.meta{display:flex;gap:8px;align-items:center;font-size:.86rem;color:#615368}.meta .icon{width:16px;height:16px}.openlabel{border-top:1px solid #e8dfeb;display:flex;justify-content:space-between;align-items:center;padding:11px 23px;width:100%;font-weight:680;color:#604289;font-size:.94rem}.orange .openlabel{color:#85451d;border-color:#ede0d0}.openlabel .icon{width:18px}.exam{border-radius:19px;background:var(--plum);color:white;display:flex;align-items:center;gap:18px;padding:22px 24px;margin-top:23px;position:relative;overflow:hidden}.examIcon{display:grid;place-items:center;border:1px solid #ffffff36;color:#f2dfb5;background:#ffffff0b;width:55px;height:55px;flex-shrink:0;border-radius:15px;transform:rotate(-4deg)}.examIcon .icon{width:30px;height:30px}.exam h2{font-size:1.45rem;letter-spacing:-.04em}.exam p{color:#e5dced;font-size:.95rem}.action,.light{border:0;background:var(--plum);color:white;border-radius:12px;padding:12px 19px;font-weight:700;min-height:46px}.action:hover{background:#563775}.light{background:#fffbf3;color:var(--plum);margin-left:auto;white-space:nowrap}.light:hover{background:#efe4ff}footer{border-top:1px solid #ded8df;display:flex;align-items:center;gap:8px;color:#716678;font-size:.83rem;padding:17px 0 23px}.footmark{font-size:1.2rem}
 .back{margin:0 0 18px;font-size:.9rem}.inner{max-width:780px;margin:auto}.inner h1{font-size:clamp(2.25rem,5vw,3.8rem)}.lessonlist{margin:22px 0;display:grid;gap:9px}.lesson{display:flex;align-items:center;gap:14px;text-align:left;border:1px solid #d6cbdf;background:#fffdff;border-radius:14px;padding:13px 17px;width:100%}.lesson:hover,.answer:hover:not(:disabled){background:#f2edf8}.code{background:var(--lav);color:#4b326c;border-radius:10px;padding:9px 11px;font-weight:750;flex:none}.amber .code{background:var(--apricot);color:#723f20}.lesson strong,.lesson small{display:block}.lesson small{color:var(--muted)}.lesson>.icon{margin-left:auto;flex:none}.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.qhead{display:flex;justify-content:space-between;align-items:center;gap:14px}.qhead .back{margin:0}.roundTitle{font-size:.95rem;color:var(--muted);text-align:right}.quizcard,.result,.resumebox{background:#fffefd;border:1px solid #d8cfdc;border-radius:19px;padding:clamp(18px,4vw,32px);margin:14px 0 0;box-shadow:0 3px 0 #40265009}.quizcard h2{font-size:clamp(1.35rem,3vw,1.9rem);line-height:1.2;letter-spacing:-.035em;margin:10px 0 16px}.qmeta{display:flex;justify-content:space-between;color:#694b85;font-size:.88rem;font-weight:680}.quizcard .track{height:5px;margin:9px 0 20px}.figure{display:block;width:100%;max-width:500px;margin:10px auto 16px;background:#fbf8ff;border:1px solid #e5ddeb;border-radius:12px}.figure text{font-family:var(--sans)}.figure.grid{max-width:365px}.pointable{touch-action:manipulation;cursor:crosshair}.answers{display:grid;grid-template-columns:1fr 1fr;gap:9px}.answer{border:1px solid #cfc6d7;background:#fffdfa;border-radius:12px;padding:12px 13px;text-align:left;display:flex;gap:10px;align-items:center;font-weight:550;min-height:48px}.key{display:grid;place-items:center;border-radius:7px;background:#eee8f2;width:27px;height:27px;flex:none;font-size:.83rem;color:#64516f}.answer.selected{border:2px solid #75519b;background:#f2ebff;padding:11px 12px}.answer.correct{background:#e2f5e9;border-color:#3a8561}.answer.incorrect{background:#fff0e9;border-color:#ae5d43}.fieldlabel{font-weight:650;font-size:.93rem}.entry{display:flex;align-items:center;gap:9px;margin:6px 0}.entry label{display:flex;align-items:center;gap:6px}.entry input{width:130px;max-width:100%;border:1px solid #bdb1c7;border-radius:10px;background:white;padding:10px 12px;font-size:1.12rem}.entry.pair input{width:75px}.help{font-size:.9rem;color:var(--muted);margin-bottom:8px}.actions{display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap}.feedback{margin-top:16px;padding:15px 17px;border-radius:13px;border:1px solid #a7d6b7;background:#edf8ef}.feedback.no{background:#fff0e8;border-color:#e3b6a3}.feedback h3{margin-bottom:3px;font-size:1.13rem}.feedback p+p{margin-top:5px}.feedback .solution{font-weight:700}.error{color:#992e28;font-size:.93rem}.digits,.scale,.ratiofigure{border:1px solid #e2d4c5;background:#fff5e7;padding:16px;border-radius:12px;text-align:center;margin:14px 0}.digits{font-size:clamp(2.7rem,9vw,4.4rem);font-weight:730;font-variant-numeric:tabular-nums;letter-spacing:.08em}.digits mark{color:#854108;background:#ffd49f;border-bottom:3px solid #a05318;border-radius:4px}.ratiofigure{overflow-x:auto;padding:12px}.ratiofigure table{border-collapse:collapse;width:100%;background:#fffcf6}.ratiofigure th,.ratiofigure td{padding:10px 8px;border:1px solid #d5b99b}.ratiofigure th{text-align:left}.ratiofigure td{min-width:50px}.ratiofigure b{color:#803d1a}.scale{display:flex;gap:10px;justify-content:center;align-items:center}.scale .icon{width:27px;height:27px}.resumebox{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:15px 20px;flex-wrap:wrap;margin:0 0 20px}.resumebox p{color:var(--muted)}.result h1{margin-top:10px}.score{color:#5d3984}.review{border-top:1px solid var(--line);padding:13px 0}.review strong,.review small{display:block}.review p{margin:4px 0;color:var(--muted)}details{padding:15px 0}summary{cursor:pointer;font-weight:680}.result .row{margin-top:21px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}
 @media(max-width:680px){.hero{align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:19px}.progressbox{min-width:0;width:100%;padding:8px 12px}.progressbox .track{height:5px;margin-top:5px}.cards{gap:12px}.bookbody{padding:12px}.openlabel{padding:10px 12px}.cover{aspect-ratio:2}.tab{top:7px;left:8px;font-size:.69rem;padding:5px 7px}.bookdesc{font-size:.9rem;margin-bottom:10px}.exam{padding:17px;gap:12px}.examIcon{width:42px;height:46px}.exam p{font-size:.88rem}.top,main,footer{width:calc(100% - 32px)}.top{min-height:62px;gap:11px}main{padding-top:27px}.meta{gap:5px;flex-wrap:wrap}.subject{font-size:.85rem}}
 @media(max-width:540px){.cards{grid-template-columns:1fr}.book{display:grid;grid-template-columns:32% 1fr;grid-template-rows:auto auto;border-radius:16px}.cover{grid-row:1/3;align-self:stretch;border-bottom:0;border-right:1px solid #71578c30;aspect-ratio:auto;min-height:132px}.cover svg{width:170%;max-width:none;position:absolute;left:-47%;height:100%;top:7%}.orange .cover svg{left:-43%}.tab{top:9px;font-size:.68rem;left:7px}.bookbody{padding:13px 14px 7px}.openlabel{padding:6px 14px 9px;border:0;font-size:.85rem}.bookdesc{margin:4px 0 8px}.booktitle{font-size:1.56rem}.meta{font-size:.78rem}.exam{display:grid;grid-template-columns:40px 1fr;margin-top:16px}.exam .light{grid-column:2;justify-self:start;margin:0;padding:8px 16px;min-height:42px}.exam h2{font-size:1.22rem}.answers{grid-template-columns:1fr}.subject,.headsep{display:none}.lesson{padding:11px;gap:10px}.qhead{align-items:center}.sound{padding:6px 11px}.actions>.action{flex-grow:1}.sub{font-size:1rem}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
-.signout{margin-left:auto;color:var(--plum);padding:10px 0;font-weight:650}
-
-#exercise{min-height:100svh;display:flex;flex-direction:column}#exercise[hidden]{display:none}</style></head><body><section id="signin" class="result" style="width:min(92%,460px);margin:12vh auto;padding:32px"><div class="over">Reken · Wiskunde</div><h1 style="font-size:2.55rem">Klaar om te oefenen?</h1><p class="sub">96 vragen over assenstelsels en getallen. Log in met je eigen ChatGPT-account.</p><p style="margin-top:22px"><a id="start" class="action" style="display:inline-block;text-decoration:none" href="https://reken.gavinvdv73.chatgpt.site/">Inloggen en oefenen</a></p><p id="login-note" role="status"></p><p style="margin-top:16px"><a href="https://reken.gavinvdv73.chatgpt.site/">Direct naar de oefensite</a></p></section><div id="exercise" hidden>
+</style></head><body>
 <header><div class="top"><button class="brand" id="homeBrand" aria-label="Reken, naar het hoofdmenu"><span class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 25h23M6 22l7-12 6 8 8-12"/><circle cx="13" cy="10" r="2"/><circle cx="19" cy="18" r="2"/></svg></span>Reken</button><span class="headsep"></span><span class="subject">Wiskunde</span><button id="sound" class="sound"></button></div></header>
-<main id="main"></main><footer><span class="footmark">▦</span> Reken <span>·</span> Wiskunde oefenen <a id="signout" class="signout" href="https://reken.gavinvdv73.chatgpt.site/signout-with-chatgpt?return_to=%2F" target="_top">Uitloggen</a></footer>
-</div><script>function boot({chapters,bank,mapPlaces}){
-const fmt=n=>new Intl.NumberFormat("nl-NL",{maximumFractionDigits:5,useGrouping:false}).format(n);
+<main id="main"></main><footer><span class="footmark">▦</span> Reken <span>·</span> Wiskunde oefenen</footer>
+<script>
+"use strict";
+const chapters = [
+ {id:3,title:"Assenstelsel",desc:"Kaarten, coördinaten en grafieken",parts:["Plattegrond, kaart en route","Assenstelsel","Volledig assenstelsel","Grafieken aflezen","Globale grafieken","Gemengde opgaven"]},
+ {id:4,title:"Getallen",desc:"Cijfers, afronden en verhoudingen",parts:["Waarde cijfers","Afronden","Verhoudingstabel","Gemengde opgaven"]}
+];
+const bank = [];
+const fmt = n => new Intl.NumberFormat("nl-NL",{maximumFractionDigits:5,useGrouping:false}).format(n);
+function add(part,prompt,answer,why,extra={}) {
+  bank.push({id:part+"-"+(1+bank.filter(q=>q.part===part).length),part,prompt,answer,why,...extra});
+}
 const pt=(x,y)=>"("+x+", "+y+")";
+function point(part,x,y,full=false) {
+  add(part,"Zet punt P op "+pt(x,y)+".",pt(x,y),`Begin bij (0, 0). ${x===0?"Blijf op de verticale as":`Ga ${Math.abs(x)} vakjes naar ${x<0?"links":"rechts"}`}. ${y===0?"Blijf op de horizontale as.":`Ga daarna ${Math.abs(y)} vakjes ${y<0?"omlaag":"omhoog"}.`}`,{kind:"point",visual:{type:"grid",full},xy:[x,y]});
+}
+function readPoint(part,x,y,full=false) {
+  add(part,"Wat zijn de coördinaten van punt P?",pt(x,y),`Lees eerst de horizontale as af (x = ${x}) en daarna de verticale as (y = ${y}). Samen is dat ${pt(x,y)}.`,{kind:"pair",visual:{type:"grid",full,mark:[x,y]},xy:[x,y]});
+}
+function move(part,x,y,dx,dy) {
+  const end=[x+dx,y+dy];
+  add(part,`Je start bij ${pt(x,y)} en gaat ${Math.abs(dx)} vakjes naar ${dx<0?"links":"rechts"} en ${Math.abs(dy)} ${dy<0?"omlaag":"omhoog"}. Waar eindig je?`,pt(...end),`Horizontaal: ${x} ${dx<0?"−":"+"} ${Math.abs(dx)} = ${end[0]}. Verticaal: ${y} ${dy<0?"−":"+"} ${Math.abs(dy)} = ${end[1]}. Je eindigt bij ${pt(...end)}.`,{kind:"pair",xy:end,visual:{type:"grid",full:part!=="3.2"&&part!=="3.6",mark:[x,y],label:"Start"}});
+}
+function choices(part,prompt,opts,why,visual) {
+  add(part,prompt,opts[0],why,{kind:"choice",options:opts.map(x=>typeof x==="string"?{label:x}:{label:x[0],error:x[1]}),visual});
+}
+const mapPlaces=[["School","B3"],["Park","D4"],["Station","E2"],["Brug","C1"],["Markt","A2"]];
+const map={type:"map"};
+function mapQ(name,cell,wrong1,wrong2,wrong3,part="3.1"){
+ const wrong=c=>[c,`In vak ${c} ${mapPlaces.some(p=>p[1]===c)?"ligt "+mapPlaces.find(p=>p[1]===c)[0].toLowerCase():"staat geen plaatsnaam"}. Lees de kolomletter onderaan en het rijnummer links.`];
+ choices(part,`In welk kaartvak ligt ${({School:"de school",Station:"het station",Park:"het park"})[name]}?`,[cell,...[wrong1,wrong2,wrong3].map(wrong)],`${name} ligt in kolom ${cell[0]} en rij ${cell[1]}. Het kaartvak is dus ${cell}.`,map);
+}
+mapQ("School","B3","B2","C3","B4");mapQ("Station","E2","D2","E3","B3");mapQ("Park","D4","D3","C4","E4");
+function scaleQ(part,cm,m){
+ add(part,`Op de kaart is de route ${fmt(cm)} cm lang. Hoeveel meter is dat in werkelijkheid?`,cm*m,`Elke centimeter stelt ${m} meter voor. Vermenigvuldig de kaartafstand met ${m}: ${fmt(cm)} × ${m} = ${fmt(cm*m)} meter.`,{unit:"m",visual:{type:"scale",m},mistakes:[[cm,"Je hebt de lengte op papier ingevuld. De vraag gaat over de werkelijke afstand."]]});
+}
+scaleQ("3.1",4,50);scaleQ("3.1",2.5,100);scaleQ("3.1",7,20);
+function routeQ(part,start,h,v){
+ const dest=String.fromCharCode(start.charCodeAt(0)+h)+(Number(start[1])+v);
+ const path=`${Math.abs(h)} vak${Math.abs(h)>1?"ken":""} naar het ${h>0?"oosten":"westen"} en ${Math.abs(v)} naar het ${v>0?"noorden":"zuiden"}`;
+ const wrong=[start,String.fromCharCode(start.charCodeAt(0)+h)+start[1],start[0]+(Number(start[1])+v)];
+ choices(part,`Je vertrekt uit ${start} en gaat ${path}. In welk vak kom je?`,[dest,[wrong[0],"Dat is je vertrekpunt. Volg beide delen van de route."],[wrong[1],"Je hebt alleen de horizontale stap gezet. Volg daarna ook de verticale stap."],[wrong[2],"Je hebt alleen de verticale stap gezet. De kolomletter verandert ook."]],`Van ${start} ga je eerst naar ${wrong[1]}. Daarna kom je in ${dest}. Het noorden ligt bovenaan.`,map);
+}
+routeQ("3.1","B3",2,-1);routeQ("3.1","E2",-2,2);
+choices("3.1","In welke richting ligt het station vanaf de markt?",["Oost",["West","West is naar links op deze kaart. Het station ligt rechts van de markt."],["Noord","Noord is omhoog. Markt en station liggen in dezelfde rij."],["Zuid","Zuid is omlaag. De rij verandert hier niet."]],"Beide plekken liggen in rij 2. Van A naar E ga je naar rechts, dus naar het oosten.",map);
+add("3.1","Een wandelpad is in werkelijkheid 600 meter lang. Hoeveel centimeter is het op deze kaart?",6,"Elke centimeter staat voor 100 meter. In 600 meter passen zes stukken van 100 meter. Op de kaart is dat 6 cm.",{unit:"cm",visual:{type:"scale",m:100}});
+[[2,5],[6,1],[0,4],[4,3]].forEach(p=>point("3.2",...p));
+[[5,2],[1,6],[4,0],[3,5]].forEach(p=>readPoint("3.2",...p));
+move("3.2",1,2,3,2);move("3.2",5,5,-2,-4);
+[[-3,2],[2,-4],[-2,-3],[0,-4]].forEach(p=>point("3.3",...p,true));
+[[-4,1],[3,-2],[-1,-3],[-3,0]].forEach(p=>readPoint("3.3",...p,true));
+move("3.3",-2,1,3,-4);move("3.3",2,-2,-5,4);
+const temp={type:"line",name:"Temperatuur buiten",x:"Tijd (uur)",y:"Temperatuur (°C)",xs:[8,10,12,14,16],ys:[4,8,14,16,10],max:18,step:2};
+const bike={type:"line",name:"Fietstocht",x:"Tijd (min)",y:"Afstand vanaf huis (km)",xs:[0,10,20,30,40],ys:[0,4,4,8,6],max:10,step:2};
+const bath={type:"line",name:"Water in het bad",x:"Tijd (min)",y:"Hoeveelheid (liter)",xs:[0,2,4,6,8],ys:[10,30,50,50,20],max:60,step:10};
+function graphQ(part,prompt,n,why,unit,fig,mistakes=[]){add(part,prompt,n,why,{unit,visual:fig,mistakes});}
+graphQ("3.4","Hoe warm is het om 12 uur?",14,"Zoek 12 op de tijdas. Ga omhoog tot het punt op de lijn en lees links 14 °C af.","°C",temp,[[12,"12 is het tijdstip op de horizontale as. Je zoekt de temperatuur op de verticale as."]]);
+graphQ("3.4","Om welk uur is het het warmst?",14,"Het hoogste punt van de lijn ligt op 16 °C. Recht onder dat punt lees je 14 uur af.","uur",temp,[[16,"16 is de hoogste temperatuur. De vraag gaat over het bijbehorende tijdstip."]]);
+graphQ("3.4","Hoeveel graden warmer wordt het tussen 8 en 12 uur?",10,"Om 8 uur is het 4 °C en om 12 uur 14 °C. De toename is 14 − 4 = 10 graden.","°C",temp,[[14,"14 °C is de eindtemperatuur. Trek de begintemperatuur ervan af."]]);
+graphQ("3.4","Hoeveel kilometer van huis is de fietser na 30 minuten?",8,"Ga bij 30 minuten omhoog naar de lijn. Het punt ligt ter hoogte van 8 km.","km",bike);
+graphQ("3.4","Hoeveel minuten blijft de afstand van huis achter elkaar gelijk?",10,"Van minuut 10 tot minuut 20 is de lijn horizontaal. Dat duurt 20 − 10 = 10 minuten.","min",bike,[[20,"20 is de eindtijd van het horizontale stuk. Gevraagd wordt hoe lang dat stuk duurt."]]);
+graphQ("3.4","Hoeveel kilometer dichter bij huis komt de fietser tussen minuut 30 en 40?",2,"Bij minuut 30 is de fietser 8 km van huis en bij minuut 40 nog 6 km. Het verschil is 8 − 6 = 2 km.","km",bike);
+graphQ("3.4","Hoeveel liter zit er bij de start al in het bad?",10,"Bij tijdstip 0 raakt de lijn de verticale as op 10 liter. Het bad was dus al deels gevuld.","liter",bath);
+graphQ("3.4","Na hoeveel minuten zit er voor het eerst 50 liter in het bad?",4,"De lijn bereikt 50 liter bij minuut 4 en blijft daarna tot minuut 6 op 50 liter.","min",bath,[[6,"Bij minuut 6 zit er nog steeds 50 liter in. Kijk wanneer de lijn die hoogte voor het eerst bereikt."]]);
+graphQ("3.4","Hoeveel liter verdwijnt uit het bad tussen minuut 6 en 8?",30,"De hoeveelheid daalt van 50 naar 20 liter. Het verschil is 50 − 20 = 30 liter.","liter",bath);
+graphQ("3.4","Hoeveel graden koelt het af tussen 14 en 16 uur?",6,"De temperatuur daalt van 16 °C naar 10 °C. Het verschil is 6 graden.","°C",temp);
+function trend(part,title,ys,prompt,opts,why,y="Hoogte"){
+ choices(part,prompt,opts,why,{type:"trend",name:title,x:"Tijd",y,ys});
+}
+trend("3.5","Een wandeling",[1,4,4,2],"Wat vertelt deze grafiek over de wandelroute?",["Eerst omhoog, dan vlak, dan omlaag",["Steeds omhoog","Het laatste stuk van de lijn daalt."],["Eerst omlaag, dan omhoog","De lijn begint juist met een stijging."],["De hele tijd vlak","Alleen het middelste deel is horizontaal."]],"Lees van links naar rechts. De hoogte neemt eerst toe, blijft even gelijk en neemt daarna af.");
+trend("3.5","Een fietsrit",[0,2,5,5],"Wat gebeurt er aan het einde met de snelheid?",["Die blijft gelijk",["De fietser staat stil","Stilstaan betekent snelheid nul. De lijn ligt boven nul."],["Die neemt toe","De laatste lijn loopt horizontaal."],["Die neemt af","Een afname zou een dalende lijn geven."]],"Het laatste stuk is horizontaal en ligt boven nul. De fietser rijdt daar met constante snelheid.","Snelheid");
+trend("3.5","Een emmer water",[5,4,2,0],"Welke situatie past bij deze grafiek?",["Een emmer loopt leeg",["Een emmer loopt vol","Bij vullen zou de hoeveelheid water stijgen."],["De emmer blijft vol","De lijn zou dan horizontaal zijn."],["De emmer wordt eerst gevuld","De lijn daalt al vanaf het begin."]],"De hoeveelheid water wordt steeds kleiner en eindigt bij nul.","Water");
+trend("3.5","Een ballonvaart",[1,2,5,5],"Tijdens welk stuk stijgt de ballon het snelst?",["Het middelste stuk",["Het eerste stuk","De eerste stijging is minder steil dan de tweede."],["Het laatste stuk","Aan het einde blijft de hoogte gelijk."],["Overal even snel","De drie stukken hebben verschillende hellingen."]],"De tijdvakken zijn even lang. In het middelste stuk wint de ballon de meeste hoogte.");
+trend("3.5","Een warme drank",[5,3,2,1.5],"Hoe verandert de temperatuur?",["Daalt steeds langzamer",["Daalt steeds sneller","De lijn wordt steeds minder steil."],["Stijgt steeds langzamer","De lijn gaat naar beneden."],["Blijft gelijk","De eindtemperatuur is lager dan de begintemperatuur."]],"De lijn daalt. In elk volgend tijdvak is de daling kleiner.","Temperatuur");
+trend("3.5","Een lift",[0,4,4,0],"Wanneer blijft de lift op dezelfde hoogte?",["Tijdens het middelste stuk",["Tijdens het eerste stuk","De lijn gaat eerst omhoog."],["Tijdens het laatste stuk","De lijn gaat aan het einde omlaag."],["Tijdens de hele rit","De lift stijgt eerst en daalt later."]],"In het midden loopt de lijn horizontaal. In die tijd verandert de hoogte niet.");
+trend("3.5","Naar huis",[5,3,1,0],"Wat betekent het einde van deze lijn?",["Je bent thuis",["Je bent op het verste punt","De afstand is juist nul."],["Je loopt steeds sneller","De verticale as geeft afstand vanaf huis aan."],["Je bent net vertrokken","Aan het begin ben je al een eind van huis."]],"Op het eind is de afstand vanaf huis nul. Je bent dus thuis.","Afstand van huis");
+trend("3.5","De waterkraan",[0,2,4,6],"Wat kun je zeggen over het vullen?",["Er komt per tijdvak evenveel water bij",["Er komt steeds meer water per tijdvak bij","De lijn wordt niet steiler."],["Het water stroomt weg","De hoeveelheid stijgt juist."],["Het vullen stopt halverwege","Er is geen horizontaal deel."]],"Een rechte stijgende lijn betekent dat er in gelijke tijden evenveel water bijkomt.","Water");
+trend("3.5","Een voorbijgaande bui",[1,5,2,0],"Wanneer regent het het hardst?",["Bij de eerste knik",["Helemaal aan het begin","De lijn ligt bij de eerste knik hoger."],["Bij de tweede knik","De lijn is dan al gedaald."],["Helemaal op het eind","Aan het einde is de regensterkte nul."]],"De verticale as geeft de regensterkte aan. Bij de eerste knik bereikt die haar hoogste waarde.","Regensterkte");
+trend("3.5","Een sprint",[0,3,5,0],"Wat betekent de laatste daling?",["De loper remt af tot stilstand",["De loper loopt een heuvel af","De grafiek geeft snelheid aan, geen hoogte."],["De loper versnelt","De snelheid wordt juist kleiner."],["De loper keert terug naar de start","De positie is niet uit deze snelheidsgrafiek af te lezen."]],"De snelheid daalt tot nul. Aan het einde staat de loper stil.","Snelheid");
+point("3.6",5,3);readPoint("3.6",-2,4,true);move("3.6",2,4,3,-2);
+routeQ("3.6","D4",-2,-2);scaleQ("3.6",3.5,40);
+graphQ("3.6","Hoeveel liter komt er in de eerste vier minuten bij?",40,"Bij de start zit er 10 liter in het bad. Bij minuut 4 is dat 50 liter. Er komt 50 − 10 = 40 liter bij.","liter",bath);
+graphQ("3.6","Hoe ver is de fietser aan het einde van de rit van huis?",6,"Het laatste meetpunt staat bij minuut 40. De bijbehorende hoogte op de grafiek is 6 km.","km",bike);
+trend("3.6","Een bergpad",[3,1,1,4],"Hoe loopt het bergpad?",["Omlaag, vlak, omhoog",["Omhoog, vlak, omlaag","Lees de grafiek van links naar rechts."],["De hele tijd omhoog","De eerste lijn daalt."],["Omlaag, omhoog, vlak","Het vlakke stuk ligt in het midden."]],"De lijn daalt, blijft even op dezelfde hoogte en stijgt daarna.");
+function place(part,str,index,placeName,factor){
+ const digit=Number(str[index]),res=Number((digit*factor).toFixed(5));
+ add(part,`Wat is de waarde van het gekleurde cijfer ${digit}?`,res,`De ${digit} staat op de plaats van de ${placeName}. De waarde is ${digit} × ${fmt(factor)} = ${fmt(res)}.`,{visual:{type:"digits",str,index},mistakes:[[digit,"Je hebt het cijfer zelf gegeven. De plaats van het cijfer bepaalt hoeveel het waard is."]]});
+}
+place("4.1","4726",1,"honderdtallen",100);place("4.1","18,35",3,"tienden",0.1);place("4.1","5092",0,"duizendtallen",1000);place("4.1","0,84",3,"honderdsten",0.01);place("4.1","764",1,"tientallen",10);place("4.1","3,506",4,"duizendsten",0.001);place("4.1","61248",0,"tienduizendtallen",10000);place("4.1","44,4",3,"tienden",0.1);
+add("4.1","Welk cijfer staat op de plaats van de tientallen in 3805?",0,"Lees vanaf rechts: 5 eenheden, 0 tientallen, 8 honderdtallen en 3 duizendtallen.");
+add("4.1","Welk cijfer staat op de plaats van de honderdsten in 14,297?",9,"Na de komma is de 2 het cijfer van de tienden, de 9 dat van de honderdsten en de 7 dat van de duizendsten.");
+function roundQ(part,n,placeVal){
+ const places={1000:["duizendtallen","honderdtallen"],100:["honderdtallen","tientallen"],10:["tientallen","eenheden"],1:["hele getallen","tienden"],0.1:["één decimaal","honderdsten"],0.01:["twee decimalen","duizendsten"]};
+ const [target,next]=places[placeVal], scaled=Math.round(n*1000),step=Math.round(placeVal*1000),ans=Math.floor((scaled+step/2)/step)*step/1000,digit=Math.floor(scaled/(step/10))%10;
+ add(part,`Rond ${fmt(n)} af op ${target}.`,ans,`Kijk naar het cijfer van de ${next}: dat is ${digit}. ${digit>=5?"Bij 5 of hoger rond je omhoog.":"Bij 0 t/m 4 rond je omlaag."} Afgerond op ${target} krijg je ${placeVal<1?ans.toFixed(placeVal===0.1?1:2).replace(".",","):fmt(ans)}.`,{mistakes:[[n,"Je hebt het oorspronkelijke getal ingevuld. Voer de gevraagde afronding nog uit."]]});
+}
+[[347,10],[865,10],[159,100],[1249,100],[3750,1000],[8.49,1],[13.5,1],[6.84,0.1],[12.96,0.1],[3.476,0.01]].forEach(p=>roundQ("4.2",...p));
+function ratio(part,thing,unit,a,b,c,prompt){
+ const res=Number((b*c/a).toFixed(5));
+ add(part,prompt,res,`${a} ${thing.toLowerCase()} hoort bij ${fmt(b)} ${unit}. Voor 1 is dat ${fmt(b)} ÷ ${a} = ${fmt(b/a)} ${unit}. Voor ${c} wordt het ${c} × ${fmt(b/a)} = ${fmt(res)} ${unit}.`,{unit,visual:{type:"ratio",thing,unit,a,b,c},mistakes:[[b/a,"Je hebt de waarde voor één berekend. Vermenigvuldig die nog met het gevraagde aantal."],[b,"Dat is de bekende waarde uit de tabel. De vraag gaat over de kolom met het vraagteken."]]});
+}
+ratio("4.3","Broodjes","euro",3,6,7,"Wat kosten 7 broodjes?");ratio("4.3","Personen","gram",4,300,6,"Hoeveel gram pasta heb je nodig voor 6 personen?");ratio("4.3","Minuten","liter",5,20,12,"Hoeveel liter stroomt er in 12 minuten uit de kraan?");ratio("4.3","Schriften","euro",4,10,6,"Hoeveel betaal je voor 6 schriften?");ratio("4.3","Uren","km",2,30,5,"Hoeveel kilometer fiets je in 5 uur bij hetzelfde tempo?");ratio("4.3","Flessen","liter",3,4.5,8,"Hoeveel liter zit er in 8 van deze flessen?");ratio("4.3","Porties","ml",6,450,2,"Hoeveel milliliter melk heb je nodig voor 2 porties?");ratio("4.3","Meters","euro",5,17.5,2,"Hoeveel kost 2 meter lint?");ratio("4.3","Dozen","stuks",4,48,9,"Hoeveel potloden zitten er in 9 dozen?");ratio("4.3","Dagen","pagina’s",3,27,7,"Hoeveel pagina’s lees je in 7 dagen bij hetzelfde tempo?");
+place("4.4","25381",1,"duizendtallen",1000);place("4.4","7,391",3,"honderdsten",0.01);
+roundQ("4.4",49.95,0.1);roundQ("4.4",785,100);
+ratio("4.4","Kaartjes","euro",5,37.5,3,"Wat kosten 3 toegangskaartjes?");
+ratio("4.4","Pannenkoeken","gram",8,200,12,"Hoeveel gram meel heb je nodig voor 12 pannenkoeken?");
+add("4.4","Een zak van 3 kg appels kost € 7,99. Wat kost 1 kg, afgerond op centen?",2.66,"Deel € 7,99 door 3. Je krijgt € 2,6633… per kg. Het derde cijfer na de komma is 3, dus de prijs wordt € 2,66.",{unit:"euro",mistakes:[[2.67,"De derde decimaal is 3. Rond daarom omlaag op twee decimalen."]]});
+add("4.4","Een kaartje kost € 4,75. Wat kosten 6 kaartjes samen, afgerond op hele euro’s?",29,"Reken eerst met de exacte prijs: 6 × € 4,75 = € 28,50. Rond pas het eindbedrag af. Een halve euro rond je omhoog naar € 29.",{unit:"euro",mistakes:[[30,"Je hebt waarschijnlijk eerst de prijs per kaartje afgerond. Rond pas af nadat je de totale prijs hebt berekend."],[28.5,"Het totaal is goed berekend. Rond dit bedrag nog af op hele euro’s."]]});
+
+</script>
+<script>
 "use strict";
 const iconPaths={
  sound:'<path d="M3 9h4l5-4v14l-5-4H3z M16 8a6 6 0 0 1 0 8 M19 5a10 10 0 0 1 0 14"/>',
@@ -81,13 +187,15 @@ function figure(q,selected,record){
  return "";
 }
 
+</script>
+<script>
 "use strict";
 const main=document.getElementById("main"),byId=new Map(bank.map(q=>[q.id,q]));
 const parts=chapters.flatMap(ch=>ch.parts.map((name,i)=>({code:ch.id+"."+(i+1),name})));
 const getPart=code=>parts.find(p=>p.code===code);
-const storagePrefix=document.documentElement.dataset.storagePrefix;
-function readLocal(key,fallback){try{return JSON.parse(localStorage.getItem(storagePrefix+key))??fallback;}catch{return fallback;}}
-function writeLocal(key,value){try{localStorage.setItem(storagePrefix+key,JSON.stringify(value));}catch{}}
+const storagePrefix="reken-gast-";
+function readLocal(key,fallback){try{return JSON.parse(sessionStorage.getItem(storagePrefix+key))??fallback;}catch{return fallback;}}
+function writeLocal(key,value){try{sessionStorage.setItem(storagePrefix+key,JSON.stringify(value));}catch{}}
 let sound=readLocal("sound",true),stats=readLocal("stats",{}),run=readLocal("run",null),chosen=null,ctx=null;
 if(run&&(!Array.isArray(run.ids)||!run.ids.length||run.ids.some(id=>!byId.has(id))||!Array.isArray(run.answers)))run=null;
 const correctCount=()=>bank.filter(q=>stats[q.id]?.mastered).length;
@@ -201,57 +309,5 @@ main.addEventListener("click",e=>{
 });
 window.addEventListener("hashchange",render);render();
 
-}
-"use strict";
-const hosted = "https://reken.gavinvdv73.chatgpt.site";
-const pages = "https://gavinvandervorst4-eng.github.io/reken/";
-const onPages = location.origin === new URL(pages).origin && (location.pathname === "/reken/" || location.pathname === "/reken/index.html");
-const pendingKey = "reken:login:pending", activeKey = "reken:login:lesson";
-const message = document.getElementById("login-note");
-const start = document.getElementById("start");
-function removeSession(){try{sessionStorage.removeItem(pendingKey);sessionStorage.removeItem(activeKey);}catch{}}
-start.addEventListener("click", event => {
-  if (!onPages || !window.DecompressionStream) return;
-  event.preventDefault();
-  try {
-    const nonce=crypto.randomUUID();
-    sessionStorage.setItem(pendingKey,nonce);
-    location.assign(hosted+"/github-lessen?start="+encodeURIComponent(nonce));
-  } catch {location.assign(hosted+"/");}
-});
-async function openLessons(){
-  if(!onPages)return;
-  let encoded,profile;
-  const callback=location.hash.startsWith("#lessen=");
-  try{
-    if(callback){
-      const params=new URLSearchParams(location.hash.slice(1));
-      history.replaceState(null,"",location.pathname);
-      const pending=sessionStorage.getItem(pendingKey);
-      sessionStorage.removeItem(pendingKey);
-      if(!pending || pending!==params.get("start")) return;
-      encoded=params.get("lessen");profile=params.get("profiel");
-    }else{
-      const cached=JSON.parse(sessionStorage.getItem(activeKey)||"null");
-      if(!cached)return;
-      ({encoded,profile}=cached);
-    }
-    if(!encoded || encoded.length>100000 || !/^[a-f0-9]{64}$/.test(profile))throw new Error();
-    const bytes=Uint8Array.from(atob(encoded.replace(/-/g,"+").replace(/_/g,"/")),c=>c.charCodeAt(0));
-    const hash=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),n=>n.toString(16).padStart(2,"0")).join("");
-    if(hash!=="2347452d09550cf3da34ed1ad887922fed5413355aa1767fd505297edabf1599")throw new Error();
-    const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
-    const lessons=JSON.parse(await new Response(stream).text());
-    sessionStorage.setItem(activeKey,JSON.stringify({encoded,profile}));
-    document.documentElement.dataset.storagePrefix="reken-pages-"+profile+"-";
-    document.getElementById("signin").remove();
-    document.getElementById("exercise").hidden=false;
-    document.getElementById("signout").addEventListener("click",removeSession);
-    boot(lessons);
-  }catch{
-    removeSession();
-    if(message)message.textContent="Open Reken opnieuw om de vragen te laden. Je kunt ook direct op de oefensite verder.";
-  }
-}
-openLessons();
-</script></body></html>
+</script>
+</body></html>
