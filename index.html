@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="nl" ><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fcfaf5"><title>Reken · Wiskunde oefenen</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%233a2452'/%3E%3Cpath d='M9 29l10-15 9 10 11-13M9 37h30' fill='none' stroke='%23dcc8fc' stroke-width='4'/%3E%3C/svg%3E"><style>:root{color-scheme:light;--bg:#fcfaf5;--ink:#30233c;--muted:#665d6d;--plum:#432b62;--violet:#623ea9;--lav:#e9ddff;--apricot:#ffe0bf;--line:#ded8df;--sans:"DM Sans","Avenir Next","Segoe UI",Arial,sans-serif;--display:"Bricolage Grotesque","Avenir Next",var(--sans)}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:1rem/1.5 var(--sans);background-color:var(--bg);background-image:linear-gradient(#7560990a 1px,transparent 1px),linear-gradient(90deg,#7560990a 1px,transparent 1px);background-size:26px 26px;min-height:100vh;display:flex;flex-direction:column}button,input{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #8658c2;outline-offset:3px}button:disabled{cursor:default}header{background:#fcfaf5f5;border-bottom:1px solid #ded9df}.top,main,footer{width:min(100% - 48px,1040px);margin-inline:auto}.top{min-height:76px;display:flex;align-items:center;gap:18px}.brand,.bare{background:none;border:0;padding:0}.brand{display:flex;align-items:center;gap:10px;font:800 1.65rem var(--display);letter-spacing:-.07em}.logo{width:37px;height:37px;background:var(--plum);border-radius:11px;display:grid;place-items:center;transform:rotate(-5deg)}.logo svg{width:29px;fill:none;stroke:#e2c9ff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.logo circle{fill:#fff0c4}.headsep{height:20px;border-left:1px solid var(--line)}.subject,.muted{color:var(--muted)}.subject{font-size:.92rem}.sound,.outline,.back{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:650;font-size:.92rem;min-height:44px;background:var(--bg);border:1px solid var(--line);border-radius:13px;padding:8px 15px}.sound{margin-left:auto}.sound svg,.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.sound:hover,.outline:hover,.back:hover{background:#f0eaf4}
+main{flex:1;padding:clamp(28px,4vw,60px) 0 46px}.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:30px}.over{font-size:.8rem;text-transform:uppercase;letter-spacing:.13em;font-weight:750;color:#6d577d;display:flex;align-items:center;gap:8px}.over:before{content:"";height:2px;width:23px;background:#a587c3}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--display)}h1{font-size:clamp(2.5rem,5.25vw,4.35rem);letter-spacing:-.069em;line-height:1.02;margin:.15em 0 .19em;font-weight:770}.sub{color:var(--muted);font-size:1.06rem}.progressbox{min-width:215px;border:1px solid var(--line);background:#fffdfa;border-radius:15px;padding:13px 15px;align-self:center}.progtitle{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:.86rem}.progtitle strong{font-variant-numeric:tabular-nums}.track{height:7px;overflow:hidden;background:#e8e1eb;border-radius:9px;margin-top:8px}.track i{display:block;background:#7c54b0;height:100%;border-radius:inherit}.cards{display:grid;grid-template-columns:1fr 1fr;gap:22px}.book{position:relative;display:flex;flex-direction:column;text-align:left;background:#fffcff;border:1px solid #cabbd6;border-radius:22px;padding:0;box-shadow:0 4px 0 #4026500d;overflow:hidden;transition:transform .18s,box-shadow .18s}.book:hover{transform:translateY(-3px);box-shadow:0 7px 0 #40265010}.book.orange{border-color:#dbb995;background:#fffcf8}.cover{width:100%;position:relative;display:block;aspect-ratio:2.65;background:#e1cef6;overflow:hidden;border-bottom:1px solid #40265020}.orange .cover{background:#ffdbb4}.cover svg{width:100%;height:100%;display:block}.tab{position:absolute;top:15px;left:17px;font-size:.76rem;letter-spacing:.035em;font-weight:720;line-height:1;background:#fbf6ffdf;border:1px solid #67438642;color:#4c3465;border-radius:7px;padding:7px 10px}.orange .tab{background:#fff4e4e6;border-color:#80533244;color:#74401e}.bookbody{display:block;padding:18px 23px 15px}.booktitle{display:block;font:760 clamp(1.7rem,3vw,2.4rem)/1.15 var(--display);letter-spacing:-.055em}.bookdesc{display:block;color:var(--muted);margin:3px 0 17px}.meta{display:flex;gap:8px;align-items:center;font-size:.86rem;color:#615368}.meta .icon{width:16px;height:16px}.openlabel{border-top:1px solid #e8dfeb;display:flex;justify-content:space-between;align-items:center;padding:11px 23px;width:100%;font-weight:680;color:#604289;font-size:.94rem}.orange .openlabel{color:#85451d;border-color:#ede0d0}.openlabel .icon{width:18px}.exam{border-radius:19px;background:var(--plum);color:white;display:flex;align-items:center;gap:18px;padding:22px 24px;margin-top:23px;position:relative;overflow:hidden}.examIcon{display:grid;place-items:center;border:1px solid #ffffff36;color:#f2dfb5;background:#ffffff0b;width:55px;height:55px;flex-shrink:0;border-radius:15px;transform:rotate(-4deg)}.examIcon .icon{width:30px;height:30px}.exam h2{font-size:1.45rem;letter-spacing:-.04em}.exam p{color:#e5dced;font-size:.95rem}.action,.light{border:0;background:var(--plum);color:white;border-radius:12px;padding:12px 19px;font-weight:700;min-height:46px}.action:hover{background:#563775}.light{background:#fffbf3;color:var(--plum);margin-left:auto;white-space:nowrap}.light:hover{background:#efe4ff}footer{border-top:1px solid #ded8df;display:flex;align-items:center;gap:8px;color:#716678;font-size:.83rem;padding:17px 0 23px}.footmark{font-size:1.2rem}
+.back{margin:0 0 18px;font-size:.9rem}.inner{max-width:780px;margin:auto}.inner h1{font-size:clamp(2.25rem,5vw,3.8rem)}.lessonlist{margin:22px 0;display:grid;gap:9px}.lesson{display:flex;align-items:center;gap:14px;text-align:left;border:1px solid #d6cbdf;background:#fffdff;border-radius:14px;padding:13px 17px;width:100%}.lesson:hover,.answer:hover:not(:disabled){background:#f2edf8}.code{background:var(--lav);color:#4b326c;border-radius:10px;padding:9px 11px;font-weight:750;flex:none}.amber .code{background:var(--apricot);color:#723f20}.lesson strong,.lesson small{display:block}.lesson small{color:var(--muted)}.lesson>.icon{margin-left:auto;flex:none}.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.qhead{display:flex;justify-content:space-between;align-items:center;gap:14px}.qhead .back{margin:0}.roundTitle{font-size:.95rem;color:var(--muted);text-align:right}.quizcard,.result,.resumebox{background:#fffefd;border:1px solid #d8cfdc;border-radius:19px;padding:clamp(18px,4vw,32px);margin:14px 0 0;box-shadow:0 3px 0 #40265009}.quizcard h2{font-size:clamp(1.35rem,3vw,1.9rem);line-height:1.2;letter-spacing:-.035em;margin:10px 0 16px}.qmeta{display:flex;justify-content:space-between;color:#694b85;font-size:.88rem;font-weight:680}.quizcard .track{height:5px;margin:9px 0 20px}.figure{display:block;width:100%;max-width:500px;margin:10px auto 16px;background:#fbf8ff;border:1px solid #e5ddeb;border-radius:12px}.figure text{font-family:var(--sans)}.figure.grid{max-width:365px}.pointable{touch-action:manipulation;cursor:crosshair}.answers{display:grid;grid-template-columns:1fr 1fr;gap:9px}.answer{border:1px solid #cfc6d7;background:#fffdfa;border-radius:12px;padding:12px 13px;text-align:left;display:flex;gap:10px;align-items:center;font-weight:550;min-height:48px}.key{display:grid;place-items:center;border-radius:7px;background:#eee8f2;width:27px;height:27px;flex:none;font-size:.83rem;color:#64516f}.answer.selected{border:2px solid #75519b;background:#f2ebff;padding:11px 12px}.answer.correct{background:#e2f5e9;border-color:#3a8561}.answer.incorrect{background:#fff0e9;border-color:#ae5d43}.fieldlabel{font-weight:650;font-size:.93rem}.entry{display:flex;align-items:center;gap:9px;margin:6px 0}.entry label{display:flex;align-items:center;gap:6px}.entry input{width:130px;max-width:100%;border:1px solid #bdb1c7;border-radius:10px;background:white;padding:10px 12px;font-size:1.12rem}.entry.pair input{width:75px}.help{font-size:.9rem;color:var(--muted);margin-bottom:8px}.actions{display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap}.feedback{margin-top:16px;padding:15px 17px;border-radius:13px;border:1px solid #a7d6b7;background:#edf8ef}.feedback.no{background:#fff0e8;border-color:#e3b6a3}.feedback h3{margin-bottom:3px;font-size:1.13rem}.feedback p+p{margin-top:5px}.feedback .solution{font-weight:700}.error{color:#992e28;font-size:.93rem}.digits,.scale,.ratiofigure{border:1px solid #e2d4c5;background:#fff5e7;padding:16px;border-radius:12px;text-align:center;margin:14px 0}.digits{font-size:clamp(2.7rem,9vw,4.4rem);font-weight:730;font-variant-numeric:tabular-nums;letter-spacing:.08em}.digits mark{color:#854108;background:#ffd49f;border-bottom:3px solid #a05318;border-radius:4px}.ratiofigure{overflow-x:auto;padding:12px}.ratiofigure table{border-collapse:collapse;width:100%;background:#fffcf6}.ratiofigure th,.ratiofigure td{padding:10px 8px;border:1px solid #d5b99b}.ratiofigure th{text-align:left}.ratiofigure td{min-width:50px}.ratiofigure b{color:#803d1a}.scale{display:flex;gap:10px;justify-content:center;align-items:center}.scale .icon{width:27px;height:27px}.resumebox{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:15px 20px;flex-wrap:wrap;margin:0 0 20px}.resumebox p{color:var(--muted)}.result h1{margin-top:10px}.score{color:#5d3984}.review{border-top:1px solid var(--line);padding:13px 0}.review strong,.review small{display:block}.review p{margin:4px 0;color:var(--muted)}details{padding:15px 0}summary{cursor:pointer;font-weight:680}.result .row{margin-top:21px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}
+@media(max-width:680px){.hero{align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:19px}.progressbox{min-width:0;width:100%;padding:8px 12px}.progressbox .track{height:5px;margin-top:5px}.cards{gap:12px}.bookbody{padding:12px}.openlabel{padding:10px 12px}.cover{aspect-ratio:2}.tab{top:7px;left:8px;font-size:.69rem;padding:5px 7px}.bookdesc{font-size:.9rem;margin-bottom:10px}.exam{padding:17px;gap:12px}.examIcon{width:42px;height:46px}.exam p{font-size:.88rem}.top,main,footer{width:calc(100% - 32px)}.top{min-height:62px;gap:11px}main{padding-top:27px}.meta{gap:5px;flex-wrap:wrap}.subject{font-size:.85rem}}
+@media(max-width:540px){.cards{grid-template-columns:1fr}.book{display:grid;grid-template-columns:32% 1fr;grid-template-rows:auto auto;border-radius:16px}.cover{grid-row:1/3;align-self:stretch;border-bottom:0;border-right:1px solid #71578c30;aspect-ratio:auto;min-height:132px}.cover svg{width:170%;max-width:none;position:absolute;left:-47%;height:100%;top:7%}.orange .cover svg{left:-43%}.tab{top:9px;font-size:.68rem;left:7px}.bookbody{padding:13px 14px 7px}.openlabel{padding:6px 14px 9px;border:0;font-size:.85rem}.bookdesc{margin:4px 0 8px}.booktitle{font-size:1.56rem}.meta{font-size:.78rem}.exam{display:grid;grid-template-columns:40px 1fr;margin-top:16px}.exam .light{grid-column:2;justify-self:start;margin:0;padding:8px 16px;min-height:42px}.exam h2{font-size:1.22rem}.answers{grid-template-columns:1fr}.subject,.headsep{display:none}.lesson{padding:11px;gap:10px}.qhead{align-items:center}.sound{padding:6px 11px}.actions>.action{flex-grow:1}.sub{font-size:1rem}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.signout{margin-left:auto;color:var(--plum);padding:10px 0;font-weight:650}
+
+#exercise{min-height:100svh;display:flex;flex-direction:column}#exercise[hidden]{display:none}</style></head><body><section id="signin" class="result" style="width:min(92%,460px);margin:12vh auto;padding:32px"><div class="over">Reken · Wiskunde</div><h1 style="font-size:2.55rem">Klaar om te oefenen?</h1><p class="sub">96 vragen over assenstelsels en getallen. Log in met je eigen ChatGPT-account.</p><p style="margin-top:22px"><a id="start" class="action" style="display:inline-block;text-decoration:none" href="https://reken.gavinvdv73.chatgpt.site/">Inloggen en oefenen</a></p><p id="login-note" role="status"></p><p style="margin-top:16px"><a href="https://reken.gavinvdv73.chatgpt.site/">Direct naar de oefensite</a></p></section><div id="exercise" hidden>
+<header><div class="top"><button class="brand" id="homeBrand" aria-label="Reken, naar het hoofdmenu"><span class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 25h23M6 22l7-12 6 8 8-12"/><circle cx="13" cy="10" r="2"/><circle cx="19" cy="18" r="2"/></svg></span>Reken</button><span class="headsep"></span><span class="subject">Wiskunde</span><button id="sound" class="sound"></button></div></header>
+<main id="main"></main><footer><span class="footmark">▦</span> Reken <span>·</span> Wiskunde oefenen <a id="signout" class="signout" href="https://reken.gavinvdv73.chatgpt.site/signout-with-chatgpt?return_to=%2F" target="_top">Uitloggen</a></footer>
+</div><script>function boot({chapters,bank,mapPlaces}){
+const fmt=n=>new Intl.NumberFormat("nl-NL",{maximumFractionDigits:5,useGrouping:false}).format(n);
+const pt=(x,y)=>"("+x+", "+y+")";
+"use strict";
+const iconPaths={
+ sound:'<path d="M3 9h4l5-4v14l-5-4H3z M16 8a6 6 0 0 1 0 8 M19 5a10 10 0 0 1 0 14"/>',
+ mute:'<path d="M3 9h4l5-4v14l-5-4H3z M16 9l6 6m0-6-6 6"/>',
+ book:'<path d="M3 5q5-2 9 1 4-3 9-1v14q-5-2-9 1-4-3-9-1z M12 6v14"/>',
+ grid:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18m6-18v18M3 9h18M3 15h18"/>',
+ layers:'<path d="m3 8 9-5 9 5-9 5z M3 12l9 5 9-5m-18 4 9 5 9-5"/>',
+ list:'<path d="M8 3H5v18h14V6l-3-3h-3 M8 10l1 1 2-3m2 2h3m-8 6 1 1 2-3m2 2h3"/>',
+ ruler:'<path d="m3 16 13-13 5 5L8 21z M13 6l3 3m-6 0 2 2m-5 1 3 3"/>'
+};
+function ic(name){return '<svg class="icon" aria-hidden="true" viewBox="0 0 24 24">'+iconPaths[name]+'</svg>';}
+function cover(ch) {
+ const purple=ch===3,stroke=purple?"#704797":"#ac6b38";
+ const grid='<defs><pattern id="paper'+ch+'" width="21" height="21" patternUnits="userSpaceOnUse"><path d="M21 0H0V21" fill="none" stroke="'+stroke+'" opacity=".22" stroke-width="1"/></pattern></defs><rect width="480" height="182" fill="url(#paper'+ch+')"/>';
+ const purpleArt='<g transform="translate(57 1)"><path d="M44 145H367m-9-5 9 5-9 5M96 165V15m-5 9 5-9 5 9" stroke="#674383" stroke-width="2" fill="none"/><g stroke="#795893" stroke-width="1.5"><path d="M140 141v8m44-8v8m44-8v8m44-8v8m44-8v8M92 112h8m-8-33h8m-8-33h8"/></g><path d="M96 145l65-51 49 15 83-70v106z" fill="#ad83d4" opacity=".27"/><path d="M96 145l65-51 49 15 83-70" stroke="#57327c" fill="none" stroke-width="4" stroke-linejoin="round"/><path d="M293 39v106H96" fill="none" stroke="#744d9b" stroke-dasharray="4 5"/><g stroke="#57327c" stroke-width="3" fill="#fcf5ff"><circle cx="161" cy="94" r="5"/><circle cx="210" cy="109" r="5"/><circle cx="293" cy="39" r="6"/></g><g fill="#4d3168" font-family="Georgia,serif" font-style="italic" font-size="17"><text x="370" y="151">x</text><text x="78" y="20">y</text><text x="82" y="163">O</text></g><g transform="rotate(-6 323 27)"><rect x="304" y="12" width="67" height="26" rx="5" fill="#fbf4ff" stroke="#86619f"/><text x="336" y="30" text-anchor="middle" fill="#593971" font-size="15" font-family="Georgia,serif" font-style="italic">P (x, y)</text></g></g>';
+ let ticks="";for(let i=0;i<30;i++)ticks+='<path d="M'+(8+i*8)+' 0v'+(i%5===0?18:i%2===0?12:8)+'"/>';
+ const orangeArt='<g transform="translate(95 49) rotate(-8)"><rect x="0" y="4" width="115" height="93" rx="9" fill="#764121" opacity=".14"/><rect width="115" height="93" rx="9" fill="#fff1d9" stroke="#a46741" stroke-width="1.5"/><text x="58" y="40" text-anchor="middle" fill="#794323" font-size="35" font-family="Georgia,serif" font-style="italic">3</text><path d="M33 48h50" stroke="#9e6137" stroke-width="2.5"/><text x="58" y="80" text-anchor="middle" fill="#794323" font-size="35" font-family="Georgia,serif" font-style="italic">4</text></g><g transform="rotate(7 291 71)"><text x="217" y="83" font-size="40" fill="#754124" font-family="Georgia,serif" font-style="italic">= 0,75</text><path d="M246 93q43 5 83-3" fill="none" stroke="#c48449" stroke-width="2.2" stroke-linecap="round"/></g><g transform="translate(210 139) rotate(-14)"><rect x="0" y="4" width="254" height="35" rx="5" fill="#925329" opacity=".16"/><rect width="254" height="34" rx="5" fill="#eab277" stroke="#9c5e36" stroke-width="1.6"/><g stroke="#9b5b32" stroke-width="1.45">'+ticks+'</g><g fill="#714020" font-size="10" font-family="sans-serif"><text x="6" y="29">0</text><text x="45" y="29">1</text><text x="85" y="29">2</text><text x="125" y="29">3</text><text x="165" y="29">4</text><text x="205" y="29">5</text></g></g>';
+ return '<svg viewBox="0 0 480 182" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+grid+(purple?purpleArt:orangeArt)+'</svg>';
+}
+const svgText=(x,y,s,opt='')=>'<text x="'+x+'" y="'+y+'" '+opt+'>'+s+'</text>';
+const line=(x,y,X,Y,s='#cbbfd4',more='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'" stroke="'+s+'" '+more+'/>';
+function gridFigure(q,selected,record){
+ const v=q.visual,lo=v.full?-4:0,hi=v.full?4:6,size=232,sx=x=>46+(x-lo)*size/(hi-lo),sy=y=>256-(y-lo)*size/(hi-lo);
+ let art="";
+ for(let n=lo;n<=hi;n++){art+=line(sx(n),20,sx(n),260)+line(41,sy(n),282,sy(n));}
+ art+=line(37,sy(0),294,sy(0),"#644b78",'stroke-width="2"')+line(sx(0),268,sx(0),12,"#644b78",'stroke-width="2"');
+ art+='<path d="M289 '+(sy(0)-3)+'l5 3-5 3 M'+(sx(0)-3)+' 17l3-5 3 5" fill="none" stroke="#644b78" stroke-width="2"/>';
+ for(let n=lo;n<=hi;n++){
+   if(n!==0){art+=svgText(sx(n),sy(0)+16,n,'text-anchor="middle"')+svgText(sx(0)-9,sy(n)+4,n,'text-anchor="end"');}
+ }
+ art+=svgText(sx(0)-7,sy(0)+16,0,'text-anchor="end"')+svgText(299,sy(0)+5,"x")+svgText(sx(0)+9,16,"y");
+ const dot=(p,c,label)=>'<circle cx="'+sx(p[0])+'" cy="'+sy(p[1])+'" r="6" fill="'+c+'" stroke="white" stroke-width="2"/>'+ (label?svgText(sx(p[0])+(p[0]===hi?-9:9),sy(p[1])+(p[1]===hi?15:-9),label,'fill="'+c+'" font-weight="750" text-anchor="'+(p[0]===hi?'end':'start')+'" style="paint-order:stroke;stroke:#fbf8ff;stroke-width:3px"'):'');
+ if(v.mark)art+=dot(v.mark,"#6533a0",v.label||"P");
+ if(q.kind==="point"){if(record){if(!record.ok)art+=dot(record.value,"#ab4b34","Jij");art+=dot(q.xy,"#197443","P");}else if(selected)art+=dot(selected,"#69349b","P");}
+ return '<svg role="img" aria-label="Assenstelsel, beide assen van '+lo+' tot '+hi+(v.mark?', gemarkeerd punt '+(v.label||'P'):'')+'" data-min="'+lo+'" data-max="'+hi+'" class="figure grid '+(q.kind==="point"&&!record?"pointable":"")+'" viewBox="0 0 318 284"><g font-size="13" fill="#584564">'+art+'</g></svg>';
+}
+function lineFigure(v){
+ const trend=v.type==="trend", max=trend?Math.max(...v.ys)+1:v.max, X=i=>66+i*254/(v.ys.length-1), Y=n=>174-n*115/max;
+ let art=svgText(16,23,v.name,'font-size="15" font-weight="700"')+svgText(23,47,v.y,'font-size="12"');
+ if(!trend){for(let n=0;n<=max;n+=v.step)art+=line(60,Y(n),329,Y(n))+svgText(54,Y(n)+4,fmt(n),'text-anchor="end"');v.xs.forEach((s,i)=>{art+=svgText(X(i),193,s,'text-anchor="middle"')+line(X(i),56,X(i),174,'#e7dfee')});}
+ else{for(let i=0;i<v.ys.length;i++)art+=line(X(i),56,X(i),174,"#e1d7e8",'stroke-dasharray="3 4"');art+=svgText(56,180,"0",'text-anchor="end"');}
+ art+=line(61,174,334,174,"#594569",'stroke-width="2"')+line(61,174,61,51,"#594569",'stroke-width="2"');
+ const points=v.ys.map((n,i)=>X(i)+","+Y(n)).join(" ");
+ art+='<polygon points="'+X(0)+',174 '+points+' '+X(v.ys.length-1)+',174" fill="#ceb4e8" opacity=".3"/><polyline points="'+points+'" stroke="#745198" stroke-width="3.3" stroke-linejoin="round" fill="none"/>'+v.ys.map((n,i)=>'<circle cx="'+X(i)+'" cy="'+Y(n)+'" r="4" stroke="#654082" stroke-width="2" fill="white"/>').join("");
+ art+=svgText(328,212,v.x,'text-anchor="end"');
+ return '<svg class="figure" viewBox="0 0 350 220" role="img" aria-label="'+v.name+', '+v.y+' tegen '+v.x+'"><g font-size="12" fill="#513e60">'+art+'</g></svg>';
+}
+function mapFigure(){
+ const cols="ABCDE";let art=svgText(18,23,"Dorpskaart",'font-weight="700" font-size="16"')+svgText(336,23,"↑ N",'text-anchor="end" font-weight="700"');
+ for(let i=0;i<=5;i++)art+=line(35+i*60,35,35+i*60,191,"#c4b5cd");
+ for(let j=0;j<=4;j++)art+=line(35,35+j*39,335,35+j*39,"#c4b5cd");
+ for(let i=0;i<5;i++)art+=svgText(65+i*60,209,cols[i],'text-anchor="middle"');
+ for(let j=0;j<4;j++)art+=svgText(22,59+j*39,4-j,'text-anchor="middle"');
+ mapPlaces.forEach(([n,c])=>{const x=35+cols.indexOf(c[0])*60,y=35+(4-Number(c[1]))*39;art+='<rect x="'+(x+2)+'" y="'+(y+2)+'" width="56" height="35" rx="5" fill="'+(n==="Park"?"#dcebd4":"#e7dcf3")+'"/>'+svgText(x+30,y+24,n,'font-size="12" text-anchor="middle" font-weight="650"');});
+ return '<svg class="figure" role="img" aria-label="Dorpskaart met kolommen A tot en met E en rijen 1 tot en met 4. Noord is boven." viewBox="0 0 352 217"><g font-size="13" fill="#4b3b58">'+art+'</g></svg>';
+}
+function figure(q,selected,record){
+ const v=q.visual;if(!v)return "";
+ if(v.type==="grid")return gridFigure(q,selected,record);
+ if(v.type==="map")return mapFigure();
+ if(v.type==="line"||v.type==="trend")return lineFigure(v);
+ if(v.type==="scale")return '<div class="scale">'+ic("ruler")+'<strong>1 cm op de kaart = '+v.m+' m in het echt</strong></div>';
+ if(v.type==="digits")return '<div class="digits" aria-label="'+v.str+'">'+[...v.str].map((s,i)=>i===v.index?'<mark>'+s+'</mark>':s).join("")+'</div>';
+ if(v.type==="ratio")return '<div class="ratiofigure"><table aria-label="Verhoudingstabel"><tbody><tr><th scope="row">'+v.thing+'</th><td>'+v.a+'</td><td>'+v.c+'</td></tr><tr><th scope="row">'+v.unit+'</th><td>'+fmt(v.b)+'</td><td><b>?</b></td></tr></tbody></table></div>';
+ return "";
+}
+
+"use strict";
+const main=document.getElementById("main"),byId=new Map(bank.map(q=>[q.id,q]));
+const parts=chapters.flatMap(ch=>ch.parts.map((name,i)=>({code:ch.id+"."+(i+1),name})));
+const getPart=code=>parts.find(p=>p.code===code);
+const storagePrefix=document.documentElement.dataset.storagePrefix;
+function readLocal(key,fallback){try{return JSON.parse(localStorage.getItem(storagePrefix+key))??fallback;}catch{return fallback;}}
+function writeLocal(key,value){try{localStorage.setItem(storagePrefix+key,JSON.stringify(value));}catch{}}
+let sound=readLocal("sound",true),stats=readLocal("stats",{}),run=readLocal("run",null),chosen=null,ctx=null;
+if(run&&(!Array.isArray(run.ids)||!run.ids.length||run.ids.some(id=>!byId.has(id))||!Array.isArray(run.answers)))run=null;
+const correctCount=()=>bank.filter(q=>stats[q.id]?.mastered).length;
+const escapeHtml=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function shuffled(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function audioReady(){if(!sound)return;try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ctx=ctx||new AC();if(ctx.state!=="running")ctx.resume().catch(()=>{});}catch{}}
+function playCue(ok){
+ if(!sound)return;audioReady();if(!ctx)return;
+ try{const t=ctx.currentTime;
+ function note(hz,start,duration,volume,type){const osc=ctx.createOscillator(),gain=ctx.createGain();osc.type=type;osc.frequency.value=hz;gain.gain.setValueAtTime(.0001,t+start);gain.gain.exponentialRampToValueAtTime(volume,t+start+.014);gain.gain.exponentialRampToValueAtTime(.0001,t+start+duration);osc.connect(gain);gain.connect(ctx.destination);osc.start(t+start);osc.stop(t+start+duration+.01);osc.onended=()=>{osc.disconnect();gain.disconnect();};}
+ if(ok){note(1046.5,0,.49,.15,"sine");note(2093,0,.25,.04,"sine");note(1568,.11,.63,.1,"sine");}
+ else{note(110,0,.16,.065,"sawtooth");note(98,.19,.19,.065,"sawtooth");}
+ }catch{}
+}
+function soundLabel(){const el=document.getElementById("sound");el.innerHTML=ic(sound?"sound":"mute")+"Geluid "+(sound?"aan":"uit");el.setAttribute("aria-label","Geluid "+(sound?"aan":"uit")+"; wissel geluidsinstelling");el.setAttribute("aria-pressed",String(sound));}
+document.getElementById("sound").onclick=()=>{sound=!sound;writeLocal("sound",sound);soundLabel();if(sound)playCue(true);};soundLabel();
+function nav(dest){if(location.hash==="#"+dest)render();else location.hash=dest;}
+document.getElementById("homeBrand").onclick=()=>nav("menu");
+function track(n,total){return '<div class="track" aria-hidden="true"><i style="width:'+100*n/total+'%"></i></div>';}
+const button=(caption,action,cl="action")=>'<button class="'+cl+'" data-act="'+action+'">'+caption+'</button>';
+const heading=(eyebrow,title,sub)=>'<div class="over">'+eyebrow+'</div><h1>'+title+'</h1><p class="sub">'+sub+'</p>';
+function showHome(){
+ let resume="";
+ if(run){const last=run.done;resume='<div class="resumebox"><div><strong>'+(last?"Laatste ronde":"Verder waar je was")+'</strong><p>'+escapeHtml(run.title)+' · '+(last?run.answers.filter(a=>a.ok).length+" van "+run.ids.length+" goed":"vraag "+(run.pos+1)+" van "+run.ids.length)+'</p></div>'+button(last?"Bekijk uitslag":"Ga verder",last?"end":"resume","outline")+'</div>';}
+ const cards=chapters.map(ch=>{const amount=bank.filter(q=>q.part.startsWith(ch.id+".")).length;return '<button class="book '+(ch.id===4?"orange":"")+'" data-act="ch-'+ch.id+'"><span class="cover">'+cover(ch.id)+'<span class="tab">Hoofdstuk '+ch.id+'</span></span><span class="bookbody"><span class="booktitle">'+ch.title+'</span><span class="bookdesc">'+ch.desc+'</span><span class="meta">'+ic("book")+ch.parts.length+' paragrafen <span>·</span> '+amount+' vragen</span></span><span class="openlabel">Kies een paragraaf '+ic("layers")+'</span></button>';}).join("");
+ main.innerHTML='<section class="hero"><div>'+heading("Wiskunde · Oefenboek","Wat wil je oefenen?","Oefen per paragraaf of test jezelf met een mix van vragen.")+'</div><div class="progressbox"><div class="progtitle"><span>Goed beantwoord</span><strong>'+correctCount()+' / '+bank.length+'</strong></div>'+track(correctCount(),bank.length)+'</div></section>'+resume+'<div class="cards">'+cards+'</div><section class="exam"><span class="examIcon">'+ic("list")+'</span><div><h2>Gemengde toets</h2><p>10 vragen uit beide hoofdstukken</p></div>'+button("Start de toets","mix","light")+'</section>';
+}
+function showChapter(ch){
+ const rows=ch.parts.map((p,i)=>{const s=ch.id+"."+(i+1),qs=bank.filter(q=>q.part===s),n=qs.filter(q=>stats[q.id]?.mastered).length;
+ return '<button class="lesson" data-act="part-'+s+'"><span class="code">'+s+'</span><span><strong>'+p+'</strong><small>'+qs.length+' vragen'+(n?" · "+n+" eerder goed":"")+'</small></span>'+ic("book")+'</button>';}).join("");
+ main.innerHTML='<div class="inner '+(ch.id===4?"amber":"")+'">'+button("Hoofdmenu","home","back")+heading("Hoofdstuk "+ch.id,ch.title,"Kies een paragraaf om te beginnen.")+'<div class="lessonlist">'+rows+'</div></div>';
+}
+function begin(title,ids,source){
+ audioReady();run={title,ids,source,pos:0,answers:[],done:false,orders:{}};
+ ids.forEach(id=>{const q=byId.get(id);if(q.options)run.orders[id]=shuffled(q.options.map((_,i)=>i));});
+ chosen=null;writeLocal("run",run);nav("oefenen");
+}
+function startPart(code){const p=getPart(code);begin(code+" "+p.name,shuffled(bank.filter(q=>q.part===code).map(q=>q.id)),code);}
+function startMix(){
+ const qs=parts.map(p=>{const eligible=bank.filter(q=>q.part===p.code),unseen=eligible.filter(q=>!stats[q.id]?.attempts);return shuffled(unseen.length?unseen:eligible)[0].id;});begin("Gemengde toets",shuffled(qs),"mix");
+}
+function fullAnswer(q){return (typeof q.answer==="number"?fmt(q.answer):q.answer)+(q.unit?" "+q.unit:"");}
+function reason(q,r){
+ if(r.ok)return q.why;
+ if(q.kind==="choice"){const pick=q.options.find(o=>o.label===r.value);return (pick?.error||"Deze keuze past niet bij de gegevens.")+" "+q.why;}
+ if(q.xy){
+ const [x,y]=r.value,[a,b]=q.xy;
+ const recap="Jij koos "+pt(x,y)+". ";
+ if(x===b&&y===a&&a!==b)return recap+"Je hebt x en y omgewisseld. "+q.why;
+ if(x===a)return recap+"Je x-coördinaat klopt. "+(y===-b&&b!==0?"Het teken van je y-coördinaat is omgekeerd. ":"Je y-coördinaat moet "+b+" zijn. ")+q.why;
+ if(y===b)return recap+"Je y-coördinaat klopt. "+(x===-a&&a!==0?"Het teken van je x-coördinaat is omgekeerd. ":"Je x-coördinaat moet "+a+" zijn. ")+q.why;
+ return recap+"Zowel de horizontale als de verticale positie verschilt van het gevraagde punt. "+q.why;
+ }
+ const match=q.mistakes?.find(m=>Math.abs(m[0]-r.value)<1e-8);
+ return "Jij gaf "+fmt(r.value)+(q.unit?" "+q.unit:"")+". "+(match?match[1]+" ":"Dat is "+(r.value>q.answer?"te hoog. ":"te laag. "))+q.why;
+}
+function quiz(){
+ const q=byId.get(run.ids[run.pos]),r=run.answers[run.pos],frozen=r?" disabled":"";
+ let input="";
+ if(q.kind==="choice"){
+ input='<div class="answers" role="group" aria-label="Kies een antwoord">'+run.orders[q.id].map((k,i)=>{const label=q.options[k].label;return '<button type="button" class="answer '+(r?(label===q.answer?"correct":label===r.value?"incorrect":""):"")+'" data-option="'+k+'" '+(r?'':'aria-pressed="false"')+frozen+'><span class="key">'+String.fromCharCode(65+i)+'</span>'+escapeHtml(label)+'</button>';}).join("")+'</div>';
+ }else if(q.xy){
+ const val=r?r.value:["",""];input=(q.kind==="point"?'<p class="help">Tik op een roosterpunt of vul x en y in.</p>':'')+'<div class="entry pair"><label>x <input type="text" inputmode="'+(q.visual?.full?"text":"numeric")+'" id="xval" aria-label="x-coördinaat" maxlength="6" autocomplete="off" value="'+val[0]+'"'+frozen+'></label><label>y <input type="text" inputmode="'+(q.visual?.full?"text":"numeric")+'" id="yval" aria-label="y-coördinaat" maxlength="6" autocomplete="off" value="'+val[1]+'"'+frozen+'></label></div>';
+ }else input='<label class="fieldlabel" for="num">Jouw antwoord</label><div class="entry"><input type="text" inputmode="decimal" autocomplete="off" id="num" maxlength="20" value="'+(r?fmt(r.value):"")+'"'+frozen+'><span>'+escapeHtml(q.unit||"")+'</span></div>';
+ const explain=r?'<section class="feedback '+(r.ok?"":"no")+'" id="feedback" aria-live="polite"><h3>'+(r.ok?"✓ Goed gedaan!":"Nog niet goed")+'</h3><p>'+escapeHtml(reason(q,r))+'</p>'+(!r.ok?'<p class="solution">Juiste antwoord: '+escapeHtml(fullAnswer(q))+'</p>':'')+'</section>':'';
+ main.innerHTML='<div class="inner"><div class="qhead">'+button("Hoofdmenu","home","back")+'<span class="roundTitle">'+escapeHtml(run.title)+'</span></div><div class="quizcard"><div class="qmeta"><span>Vraag '+(run.pos+1)+' van '+run.ids.length+'</span><span>§ '+q.part+'</span></div>'+track(run.pos+(r?1:0),run.ids.length)+'<h2 id="question">'+escapeHtml(q.prompt)+'</h2>'+figure(q,null,r)+'<form id="form">'+input+'<p class="error" id="error" role="alert"></p>'+explain+'<div class="actions">'+(r?'<button type="button" id="advance" class="action" data-act="next">'+(run.pos===run.ids.length-1?"Bekijk resultaat":"Volgende vraag")+'</button>':'<button type="submit" class="action">Controleer antwoord</button>')+'</div></form></div></div>';
+ chosen=null;
+ if(!r){
+ document.getElementById("form").onsubmit=e=>{e.preventDefault();submit(q);};
+ if(q.xy){const x=document.getElementById("xval"),y=document.getElementById("yval");const draw=()=>{if(q.kind==="point"){const pair=coordinateValues(),lo=q.visual.full?-4:0,hi=q.visual.full?4:6;const valid=pair&&pair.every(n=>n>=lo&&n<=hi);main.querySelector(".grid").outerHTML=gridFigure(q,valid?pair:null,null);}};x.addEventListener("input",draw);y.addEventListener("input",draw);}
+ }
+}
+function numberValue(s){s=s.trim().replace(/−/g,"-").replace(",",".");return /^[+-]?(?:\d+(?:\.\d+)?|\.\d+)$/.test(s)?Number(s):null;}
+function coordinateValues(){const a=numberValue(document.getElementById("xval").value),b=numberValue(document.getElementById("yval").value);return Number.isInteger(a)&&Number.isInteger(b)?[a,b]:null;}
+function submit(q){
+ if(run.answers[run.pos])return;audioReady();let value,ok;
+ if(q.kind==="choice"){if(chosen!==null)value=q.options[chosen].label;ok=value===q.answer;}
+ else if(q.xy){value=coordinateValues();ok=value&&value[0]===q.xy[0]&&value[1]===q.xy[1];}
+ else{value=numberValue(document.getElementById("num").value);ok=value!==null&&Math.abs(value-q.answer)<1e-8;}
+ if(value==null){document.getElementById("error").textContent=q.kind==="choice"?"Kies eerst een antwoord.":q.xy?"Vul voor x en y een heel getal in.":"Vul een getal in. Gebruik voor decimalen een komma of een punt.";return;}
+ if(q.kind==="point"&&value.some(n=>n<(q.visual.full?-4:0)||n>(q.visual.full?4:6))){document.getElementById("error").textContent="Kies een punt binnen het getekende rooster.";return;}
+ const record={value,ok:!!ok};run.answers.push(record);const prev=stats[q.id]||{};stats[q.id]={attempts:(prev.attempts||0)+1,mastered:!!prev.mastered||!!ok};writeLocal("stats",stats);writeLocal("run",run);playCue(ok);quiz();
+ const fb=document.getElementById("feedback");fb.setAttribute("tabindex","-1");fb.focus({preventScroll:true});fb.scrollIntoView({block:"nearest"});
+}
+function next(){
+ if(!run?.answers[run.pos])return;
+ if(run.pos===run.ids.length-1){run.done=true;writeLocal("run",run);nav("uitslag");}
+ else {run.pos++;writeLocal("run",run);quiz();window.scrollTo(0,0);const h=document.getElementById("question");h.tabIndex=-1;h.focus({preventScroll:true});}
+}
+function end(){
+ const wrong=run.ids.filter((id,i)=>!run.answers[i].ok),good=run.ids.length-wrong.length;
+ let review="";
+ if(wrong.length){review='<details><summary>Bekijk je fouten ('+wrong.length+')</summary>'+run.ids.map((id,i)=>{const q=byId.get(id),r=run.answers[i];return r.ok?"":'<div class="review"><small>Vraag '+(i+1)+' · § '+q.part+'</small><strong>'+escapeHtml(q.prompt)+'</strong>'+figure(q,null,r)+'<p>'+escapeHtml(reason(q,r))+'</p><strong>Juiste antwoord: '+escapeHtml(fullAnswer(q))+'</strong></div>';}).join("")+'</details>';}
+ main.innerHTML='<div class="inner">'+button("Hoofdmenu","home","back")+'<div class="result"><div class="over">'+escapeHtml(run.title)+'</div><h1>Ronde afgerond!</h1><p class="sub"><strong class="score">'+good+' van de '+run.ids.length+'</strong> vragen goed.</p>'+track(good,run.ids.length)+review+'<div class="row">'+(wrong.length?button("Oefen mijn fouten","retry"):"")+button("Nieuwe ronde","again",wrong.length?"outline":"action")+'</div></div></div>';
+}
+function render(){
+ chosen=null;const page=location.hash.slice(1);
+ if(page==="hoofdstuk-3"||page==="hoofdstuk-4")showChapter(chapters.find(c=>c.id===Number(page.slice(-1))));
+ else if(page==="oefenen"&&run){if(run.done)end();else quiz();}
+ else if(page==="uitslag"&&run?.done)end();else showHome();
+ window.scrollTo(0,0);
+}
+main.addEventListener("click",e=>{
+ const target=e.target;
+ const grid=target.closest(".pointable");
+ if(grid){const box=grid.getBoundingClientRect(),p=grid.createSVGPoint();p.x=e.clientX;p.y=e.clientY;const matrix=grid.getScreenCTM();if(!box.width||!matrix)return;const local=p.matrixTransform(matrix.inverse()),lo=Number(grid.dataset.min),hi=Number(grid.dataset.max),x=Math.round(lo+(local.x-46)*(hi-lo)/232),y=Math.round(lo+(256-local.y)*(hi-lo)/232);if(x<lo||x>hi||y<lo||y>hi)return;document.getElementById("xval").value=x;document.getElementById("yval").value=y;grid.outerHTML=gridFigure(byId.get(run.ids[run.pos]),[x,y],null);document.getElementById("error").textContent="";return;}
+ const opt=target.closest("[data-option]");if(opt&&!run.answers[run.pos]){chosen=Number(opt.dataset.option);main.querySelectorAll("[data-option]").forEach(b=>{b.classList.toggle("selected",b===opt);b.setAttribute("aria-pressed",String(b===opt));});document.getElementById("error").textContent="";return;}
+ const b=target.closest("[data-act]");if(!b)return;
+ const act=b.dataset.act;
+ if(act==="home")nav("menu");else if(act==="resume")nav("oefenen");else if(act==="end")nav("uitslag");else if(act.startsWith("ch-"))nav("hoofdstuk-"+act.slice(3));else if(act.startsWith("part-"))startPart(act.slice(5));else if(act==="mix")startMix();else if(act==="next")next();else if(act==="again"){if(run.source==="mix")startMix();else startPart(run.source);}else if(act==="retry"){const ids=run.ids.filter((id,i)=>!run.answers[i].ok);begin("Fouten oefenen",shuffled(ids),run.source);}
+});
+window.addEventListener("hashchange",render);render();
+
+}
+"use strict";
+const hosted = "https://reken.gavinvdv73.chatgpt.site";
+const pages = "https://gavinvandervorst4-eng.github.io/reken/";
+const onPages = location.origin === new URL(pages).origin && (location.pathname === "/reken/" || location.pathname === "/reken/index.html");
+const pendingKey = "reken:login:pending", activeKey = "reken:login:lesson";
+const message = document.getElementById("login-note");
+const start = document.getElementById("start");
+function removeSession(){try{sessionStorage.removeItem(pendingKey);sessionStorage.removeItem(activeKey);}catch{}}
+start.addEventListener("click", event => {
+  if (!onPages || !window.DecompressionStream) return;
+  event.preventDefault();
+  try {
+    const nonce=crypto.randomUUID();
+    sessionStorage.setItem(pendingKey,nonce);
+    location.assign(hosted+"/github-lessen?start="+encodeURIComponent(nonce));
+  } catch {location.assign(hosted+"/");}
+});
+async function openLessons(){
+  if(!onPages)return;
+  let encoded,profile;
+  const callback=location.hash.startsWith("#lessen=");
+  try{
+    if(callback){
+      const params=new URLSearchParams(location.hash.slice(1));
+      history.replaceState(null,"",location.pathname);
+      const pending=sessionStorage.getItem(pendingKey);
+      sessionStorage.removeItem(pendingKey);
+      if(!pending || pending!==params.get("start")) return;
+      encoded=params.get("lessen");profile=params.get("profiel");
+    }else{
+      const cached=JSON.parse(sessionStorage.getItem(activeKey)||"null");
+      if(!cached)return;
+      ({encoded,profile}=cached);
+    }
+    if(!encoded || encoded.length>100000 || !/^[a-f0-9]{64}$/.test(profile))throw new Error();
+    const bytes=Uint8Array.from(atob(encoded.replace(/-/g,"+").replace(/_/g,"/")),c=>c.charCodeAt(0));
+    const hash=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),n=>n.toString(16).padStart(2,"0")).join("");
+    if(hash!=="2347452d09550cf3da34ed1ad887922fed5413355aa1767fd505297edabf1599")throw new Error();
+    const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+    const lessons=JSON.parse(await new Response(stream).text());
+    sessionStorage.setItem(activeKey,JSON.stringify({encoded,profile}));
+    document.documentElement.dataset.storagePrefix="reken-pages-"+profile+"-";
+    document.getElementById("signin").remove();
+    document.getElementById("exercise").hidden=false;
+    document.getElementById("signout").addEventListener("click",removeSession);
+    boot(lessons);
+  }catch{
+    removeSession();
+    if(message)message.textContent="Open Reken opnieuw om de vragen te laden. Je kunt ook direct op de oefensite verder.";
+  }
+}
+openLessons();
+</script></body></html>
